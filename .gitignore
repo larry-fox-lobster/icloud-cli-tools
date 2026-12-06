@@ -41,7 +41,7 @@ session/
 *.cookies
 config.toml
 state.json
-credentials*
+/credentials*
 session/
 cache/
 audit/
